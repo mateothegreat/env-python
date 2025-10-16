@@ -1,0 +1,35 @@
+[project]
+name = "env-python"
+version = "0.1.0"
+description = "it ain't easy."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aicodeprep-gui>=1.0.4",
+    "crawl4ai>=0.7.4",
+    "docetl[parsing]>=0.2.5",
+    "docling>=2.55.0",
+    "gitfive>=1.1.9",
+    "gitingest>=0.3.1",
+    "gitlabber>=1.2.8",
+    "markitdown[all,docx,pdf,pptx]>=0.0.2",
+    "mcp-server-reddit>=0.2.0",
+    "mdformat>=0.7.22",
+    "mdformat-gofmt>=0.0.2",
+    "meson>=1.7.0",
+    "numpy<2",
+    "onnxruntime-silicon>=1.16.3",
+    "pieces-cli>=1.16.1",
+    "pre-commit>=4.2.0",
+    "pydantic>=2.11.7",
+    "setuptools>=75.8.0",
+    "shell-gpt>=1.4.5",
+    "sqlfluff>=3.3.0",
+    "tqdm>=4.67.1",
+    "yamlfmt>=1.1.1",
+]
+
+[dependency-groups]
+dev = [
+    "ipython>=9.4.0",
+]
